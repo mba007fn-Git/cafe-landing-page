@@ -1,0 +1,30 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3ec"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Travel Lab · 중·일·영·한·스페인어 비교 교실</title><style>
+*{box-sizing:border-box}body{font-family:system-ui,"Malgun Gothic",sans-serif;font-size:16px;background:#f6f3ec;margin:0;color:#173b39;display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:20px}main{width:min(100%,435px);background:white;border-radius:25px;overflow:hidden;box-shadow:0 20px 80px #102e2c19}header{background:#a9d6c6;color:#14282c;position:relative;padding:30px 28px 34px;isolation:isolate}svg{position:absolute;right:0;bottom:0;width:56%;z-index:-1}b{letter-spacing:-.5px;font-size:21px}i{background:#c05441;display:inline-block;font:700 22px/36px serif;width:36px;text-align:center;border-radius:12px 12px 12px 3px;margin-right:9px}h1{margin:46px 0 7px;font-size:26px;letter-spacing:-1.4px;line-height:1.35}p{margin:0;font-size:14px;line-height:1.65}header p{color:#29474a}form{padding:27px 28px 31px}label{font-size:15px;font-weight:650}input,button{font:inherit;width:100%;height:54px;border-radius:12px}input{text-align:center;letter-spacing:.55em;text-indent:.55em;background:#f7f9f6;border:1px solid #b8cdc4;font-size:24px;margin:10px 0 0;color:#153935}button{color:white;background:#086b61;cursor:pointer;border:0;font-weight:bold;margin-top:19px}button:hover{background:#12534d}:focus-visible{outline:3px solid #df9356;outline-offset:2px}form p{margin-top:13px;color:#536968;text-align:center;word-break:keep-all}.err{color:#ad382b;font-size:14px;margin-top:8px} @media(max-width:375px){header,form{padding:23px 20px}h1{font-size:23px}svg{width:51%}}button:disabled{background:#5f7a76;cursor:default}form p[hidden]{display:none}form .err{color:#ad382b;font-weight:600}</style></head>
+<body><main><header><svg class="art" viewBox="0 0 370 150" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<circle cx="247" cy="84" r="48" fill="#ffc486"/><path d="M0 150Q58 105 95 120Q123 124 174 89Q199 76 232 105L285 130Q339 73 370 75V150" fill="#34625c"/>
+<path d="M23 150Q60 140 96 134Q124 112 176 116Q219 105 277 115Q331 97 370 87V150" fill="#588379"/>
+<path d="M72 150Q116 119 173 122T274 136Q335 93 370 111V150" fill="#25564f"/>
+<g stroke="#102f34" stroke-linejoin="round" fill="#102f34"><path d="M246 38v13M206 72q33-10 40-24 10 16 40 24zM198 94q34-9 48-20 16 12 48 20zM185 119q43-10 61-22 18 12 61 22z" stroke-width="3"/>
+<path d="M219 73h54v16h-54zm-8 22h70v16h-70zm-9 24h88v22h-88z"/><path d="M196 141h100m-106 5h112" stroke-width="4"/></g>
+<g stroke="#dbab70" stroke-width="3"><path d="M223 76v7m11-7v4m23-4v4m11-4v7m-53 16v8m12-8v5m37-5v5m13-5v8m-70 17v12m13-12v12m13-12v12m13-12v12m13-12v12m13-12v12m13-12v12"/></g>
+<path d="M48 85Q135 100 148 59T90 45Q68 79 135 61L191 27" fill="none" stroke="#d0e7d9" stroke-dasharray="4 5" opacity=".7"/>
+<path d="M174 30l14-8-9-10 4-1 13 7 10-5q8-2 5 3l-12 8-2 15-4 2-2-13-12 6-5 5-4-8z" fill="#fcf4df"/>
+<path d="M150 150q60-11 105-6t115-15v21" fill="#0f3534"/></svg><b><i lang="zh-CN">语</i>Travel Lab</b><h1>5개어<br>비교 교실</h1><p>中 · 日 · EN · 한 · ES</p></header><form id="f" autocomplete="off"><label for="pin">비밀번호 4자리</label><input type="password" inputmode="numeric" id="pin" name="pin" required minlength="4" maxlength="4" pattern="[0-9]{4}" autocomplete="off" placeholder="••••"><p class="err" id="err" role="alert" hidden></p><button type="submit" id="go">학습 시작하기</button><p>보통화 코칭 12강 · 여행 100문장 · 비교 어휘 96개</p></form></main><script>(function(){
+var f=document.getElementById('f'),pin=document.getElementById('pin'),go=document.getElementById('go'),err=document.getElementById('err'),file=null;
+function fail(m){err.textContent=m;err.hidden=false;go.disabled=false;go.textContent='학습 시작하기'}
+async function load(){
+ var r=await fetch('lesson.bin');if(!r.ok)throw Error('net');
+ var total=+r.headers.get('content-length')||0,got=0,parts=[],rd=r.body.getReader();
+ for(;;){var x=await rd.read();if(x.done)break;parts.push(x.value);got+=x.value.length;go.textContent='수업을 불러오는 중 '+(total?Math.min(100,Math.round(got/total*100))+'%':Math.round(got/1e6)+'MB')}
+ return new Uint8Array(await new Blob(parts).arrayBuffer())}
+f.addEventListener('submit',async function(e){e.preventDefault();err.hidden=true;
+ if(!window.crypto||!crypto.subtle||!window.DecompressionStream){fail('이 브라우저에서는 열 수 없어요. 최신 Safari나 Chrome에서 열어 주세요.');return}
+ go.disabled=true;go.textContent='수업을 불러오는 중';
+ try{file=file||await load()}catch(_){file=null;fail('수업을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.');return}
+ go.textContent='비밀번호 확인 중';var html;
+ try{var s=crypto.subtle,k=await s.importKey('raw',new TextEncoder().encode(pin.value),'PBKDF2',false,['deriveKey']);
+  k=await s.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:file.slice(0,16),iterations:600000},k,{name:'AES-GCM',length:256},false,['decrypt']);
+  var d=await s.decrypt({name:'AES-GCM',iv:file.slice(16,28)},k,file.slice(28));
+  html=await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('gzip'))).text()
+ }catch(_){pin.value='';fail('비밀번호가 맞지 않아요. 다시 입력해 주세요.');pin.focus();return}
+ document.open();document.write(html);document.close()})})()</script></body></html>

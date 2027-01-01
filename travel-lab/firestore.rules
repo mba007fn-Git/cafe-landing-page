@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each record is encrypted on the learner's device before it is sent.
+    // Its address is derived from a recovery code that never leaves the device.
+    match /records/{id} {
+      allow get: if id.matches('^[0-9a-f]{32}$');
+      allow list: if false;
+      allow create, update: if id.matches('^[0-9a-f]{32}$')
+        && request.resource.data.keys().hasOnly(['v', 'd', 'm'])
+        && request.resource.data.v == 1
+        && request.resource.data.d is bytes
+        && request.resource.data.d.size() > 28
+        && request.resource.data.d.size() <= 100000
+        && request.resource.data.m is int
+        && request.resource.data.m >= 202601
+        && request.resource.data.m <= 209912;
+      allow delete: if id.matches('^[0-9a-f]{32}$');
+    }
+  }
+}

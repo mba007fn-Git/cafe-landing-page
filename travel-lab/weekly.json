@@ -1,0 +1,1698 @@
+{
+ "v": 1,
+ "updated": "2027-01-02",
+ "idioms": [
+  {
+   "lang": "en",
+   "text": "break the ice",
+   "rom": "",
+   "mean": {
+    "ko": "어색한 분위기를 풀어요.",
+    "ja": "場の緊張をほぐす。",
+    "en": "To make people feel relaxed when they first meet.",
+    "es": "Romper el hielo: aliviar la tensión al conocerse.",
+    "zh": "打破冷场，让初次见面的气氛轻松起来。"
+   },
+   "ex": "She told a joke to break the ice.",
+   "exRom": "",
+   "exMean": {
+    "ko": "그녀는 어색한 분위기를 풀려고 농담을 했어요.",
+    "ja": "彼女は場を和ませようと冗談を言いました。",
+    "en": "She told a joke to break the ice.",
+    "es": "Contó un chiste para romper el hielo.",
+    "zh": "她讲了个笑话来打破冷场。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "call it a day",
+   "rom": "",
+   "mean": {
+    "ko": "그날 일을 그만 마쳐요.",
+    "ja": "その日の仕事を切り上げる。",
+    "en": "To stop working or doing something for the day.",
+    "es": "Dar por terminado el día de trabajo.",
+    "zh": "今天就到此为止，收工。"
+   },
+   "ex": "We've walked ten miles. Let's call it a day.",
+   "exRom": "",
+   "exMean": {
+    "ko": "십 마일이나 걸었어요. 오늘은 여기까지 해요.",
+    "ja": "10マイルも歩きました。今日はここまでにしましょう。",
+    "en": "We've walked ten miles. Let's call it a day.",
+    "es": "Hemos caminado diez millas. Dejémoslo por hoy.",
+    "zh": "我们走了十英里，今天就到这里吧。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "once in a blue moon",
+   "rom": "",
+   "mean": {
+    "ko": "아주 드물게, 가뭄에 콩 나듯 해요.",
+    "ja": "ごくまれに。めったにない。",
+    "en": "Very rarely.",
+    "es": "Muy rara vez; de Pascuas a Ramos.",
+    "zh": "极少，难得一次。"
+   },
+   "ex": "I eat fast food once in a blue moon.",
+   "exRom": "",
+   "exMean": {
+    "ko": "저는 패스트푸드를 아주 가끔만 먹어요.",
+    "ja": "ファストフードはめったに食べません。",
+    "en": "I eat fast food once in a blue moon.",
+    "es": "Como comida rápida muy rara vez.",
+    "zh": "我难得吃一次快餐。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "under the weather",
+   "rom": "",
+   "mean": {
+    "ko": "몸이 좀 안 좋아요.",
+    "ja": "体の調子が少し悪い。",
+    "en": "Feeling slightly ill.",
+    "es": "Estar algo indispuesto, pachucho.",
+    "zh": "身体有点不舒服。"
+   },
+   "ex": "I'm a bit under the weather today.",
+   "exRom": "",
+   "exMean": {
+    "ko": "오늘은 몸이 좀 안 좋아요.",
+    "ja": "今日は少し体調が悪いです。",
+    "en": "I'm a bit under the weather today.",
+    "es": "Hoy no me encuentro muy bien.",
+    "zh": "我今天有点不舒服。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "be on the fence",
+   "rom": "",
+   "mean": {
+    "ko": "어느 쪽으로 할지 아직 정하지 못했어요.",
+    "ja": "どちらにするか決めかねている。",
+    "en": "To be unable to decide between two things.",
+    "es": "Estar indeciso entre dos opciones.",
+    "zh": "拿不定主意，还在犹豫。"
+   },
+   "ex": "I'm on the fence about going to Spain.",
+   "exRom": "",
+   "exMean": {
+    "ko": "스페인에 갈지 말지 아직 못 정했어요.",
+    "ja": "スペインに行くかどうか迷っています。",
+    "en": "I'm on the fence about going to Spain.",
+    "es": "No me decido a ir a España.",
+    "zh": "去不去西班牙，我还在犹豫。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "hit the road",
+   "rom": "",
+   "mean": {
+    "ko": "길을 떠나요. 출발해요.",
+    "ja": "出発する。旅に出る。",
+    "en": "To leave; to start a journey.",
+    "es": "Ponerse en camino.",
+    "zh": "出发，上路。"
+   },
+   "ex": "It's getting late. Let's hit the road.",
+   "exRom": "",
+   "exMean": {
+    "ko": "늦어지네요. 이제 출발해요.",
+    "ja": "遅くなってきました。そろそろ出発しましょう。",
+    "en": "It's getting late. Let's hit the road.",
+    "es": "Se hace tarde. Pongámonos en camino.",
+    "zh": "时间不早了，我们出发吧。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "the ball is in your court",
+   "rom": "",
+   "mean": {
+    "ko": "이제 당신이 결정하거나 움직일 차례예요.",
+    "ja": "次はあなたが決める番だ。",
+    "en": "It is your turn to decide or act.",
+    "es": "Ahora te toca a ti decidir o actuar.",
+    "zh": "现在轮到你做决定了。"
+   },
+   "ex": "I made an offer. Now the ball is in your court.",
+   "exRom": "",
+   "exMean": {
+    "ko": "저는 제안을 했어요. 이제 당신이 정할 차례예요.",
+    "ja": "こちらは提案しました。次はあなたが決める番です。",
+    "en": "I made an offer. Now the ball is in your court.",
+    "es": "Ya hice mi oferta. Ahora te toca a ti.",
+    "zh": "我已经提出方案了，现在由你决定。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "cost an arm and a leg",
+   "rom": "",
+   "mean": {
+    "ko": "값이 엄청나게 비싸요.",
+    "ja": "値段がとても高い。",
+    "en": "To be very expensive.",
+    "es": "Costar un ojo de la cara.",
+    "zh": "价格贵得要命。"
+   },
+   "ex": "Hotels here cost an arm and a leg in August.",
+   "exRom": "",
+   "exMean": {
+    "ko": "여기 호텔은 8월에 엄청나게 비싸요.",
+    "ja": "ここのホテルは8月になると目が飛び出るほど高いです。",
+    "en": "Hotels here cost an arm and a leg in August.",
+    "es": "En agosto los hoteles de aquí cuestan un ojo de la cara.",
+    "zh": "这里的酒店八月份贵得要命。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "get the hang of it",
+   "rom": "",
+   "mean": {
+    "ko": "요령을 익혀요. 손에 익어요.",
+    "ja": "こつをつかむ。",
+    "en": "To learn how to do something by practising.",
+    "es": "Cogerle el truco a algo.",
+    "zh": "掌握窍门，上手。"
+   },
+   "ex": "Chopsticks are hard at first, but you'll get the hang of it.",
+   "exRom": "",
+   "exMean": {
+    "ko": "젓가락은 처음엔 어렵지만 곧 익숙해질 거예요.",
+    "ja": "箸は最初は難しいですが、すぐにこつがつかめますよ。",
+    "en": "Chopsticks are hard at first, but you'll get the hang of it.",
+    "es": "Los palillos son difíciles al principio, pero ya les cogerás el truco.",
+    "zh": "筷子一开始很难用，不过你会上手的。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "bite the bullet",
+   "rom": "",
+   "mean": {
+    "ko": "하기 싫은 일을 이를 악물고 해요.",
+    "ja": "いやなことを覚悟を決めてやる。",
+    "en": "To force yourself to do something unpleasant.",
+    "es": "Hacer de tripas corazón.",
+    "zh": "咬紧牙关，硬着头皮去做。"
+   },
+   "ex": "I bit the bullet and called the dentist.",
+   "exRom": "",
+   "exMean": {
+    "ko": "큰마음 먹고 치과에 전화했어요.",
+    "ja": "覚悟を決めて歯医者に電話しました。",
+    "en": "I bit the bullet and called the dentist.",
+    "es": "Hice de tripas corazón y llamé al dentista.",
+    "zh": "我硬着头皮给牙医打了电话。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "hit the nail on the head",
+   "rom": "",
+   "mean": {
+    "ko": "정확히 맞는 말을 해요. 핵심을 찔러요.",
+    "ja": "的を射る。ずばり言い当てる。",
+    "en": "To say exactly the right thing.",
+    "es": "Dar en el clavo.",
+    "zh": "说到点子上，一语中的。"
+   },
+   "ex": "You hit the nail on the head: we need more time.",
+   "exRom": "",
+   "exMean": {
+    "ko": "정확히 짚었어요. 우리는 시간이 더 필요해요.",
+    "ja": "まさにそのとおりです。もっと時間が必要です。",
+    "en": "You hit the nail on the head: we need more time.",
+    "es": "Has dado en el clavo: necesitamos más tiempo.",
+    "zh": "你说到点子上了，我们需要更多时间。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "spill the beans",
+   "rom": "",
+   "mean": {
+    "ko": "비밀을 말해 버려요.",
+    "ja": "うっかり秘密をもらす。",
+    "en": "To tell a secret.",
+    "es": "Irse de la lengua; contar un secreto.",
+    "zh": "泄露秘密，说漏嘴。"
+   },
+   "ex": "It's a surprise party, so don't spill the beans.",
+   "exRom": "",
+   "exMean": {
+    "ko": "깜짝 파티니까 비밀을 말하면 안 돼요.",
+    "ja": "サプライズパーティーだから、ばらさないでね。",
+    "en": "It's a surprise party, so don't spill the beans.",
+    "es": "Es una fiesta sorpresa, así que no te vayas de la lengua.",
+    "zh": "这是惊喜派对，别说漏嘴。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "keep your fingers crossed",
+   "rom": "",
+   "mean": {
+    "ko": "일이 잘되기를 빌어요.",
+    "ja": "うまくいくように祈る。",
+    "en": "To hope that things will go well.",
+    "es": "Cruzar los dedos para que algo salga bien.",
+    "zh": "祈求好运，希望一切顺利。"
+   },
+   "ex": "My exam is tomorrow. Keep your fingers crossed!",
+   "exRom": "",
+   "exMean": {
+    "ko": "내일이 시험이에요. 잘되기를 빌어 주세요!",
+    "ja": "明日が試験です。うまくいくように祈っていてください。",
+    "en": "My exam is tomorrow. Keep your fingers crossed!",
+    "es": "Mi examen es mañana. ¡Cruza los dedos!",
+    "zh": "我明天考试，祝我好运吧！"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "miss the boat",
+   "rom": "",
+   "mean": {
+    "ko": "좋은 기회를 놓쳐요.",
+    "ja": "好機を逃す。",
+    "en": "To be too late to use a chance.",
+    "es": "Perder la oportunidad; perder el tren.",
+    "zh": "错过良机。"
+   },
+   "ex": "The sale ended yesterday, so I missed the boat.",
+   "exRom": "",
+   "exMean": {
+    "ko": "세일이 어제 끝나서 기회를 놓쳤어요.",
+    "ja": "セールは昨日で終わり、機会を逃しました。",
+    "en": "The sale ended yesterday, so I missed the boat.",
+    "es": "Las rebajas acabaron ayer, así que perdí la oportunidad.",
+    "zh": "促销昨天就结束了，我错过了机会。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "be in the same boat",
+   "rom": "",
+   "mean": {
+    "ko": "같은 처지에 있어요.",
+    "ja": "同じ状況や立場にある。",
+    "en": "To be in the same difficult situation.",
+    "es": "Estar en la misma situación; estar en el mismo barco.",
+    "zh": "处境相同，同病相怜。"
+   },
+   "ex": "None of us speaks Thai, so we're all in the same boat.",
+   "exRom": "",
+   "exMean": {
+    "ko": "우리 중에 태국어를 하는 사람이 없으니 모두 같은 처지예요.",
+    "ja": "だれもタイ語が話せないので、みんな同じ立場です。",
+    "en": "None of us speaks Thai, so we're all in the same boat.",
+    "es": "Ninguno habla tailandés, así que estamos todos en el mismo barco.",
+    "zh": "我们谁都不会说泰语，大家处境一样。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "play it by ear",
+   "rom": "",
+   "mean": {
+    "ko": "미리 정하지 않고 상황을 보며 정해요.",
+    "ja": "前もって決めず、状況を見て決める。",
+    "en": "To decide as things happen, without a plan.",
+    "es": "Improvisar; decidir sobre la marcha.",
+    "zh": "不预先计划，见机行事。"
+   },
+   "ex": "We have no plan for Sunday. Let's play it by ear.",
+   "exRom": "",
+   "exMean": {
+    "ko": "일요일 계획은 없어요. 그때그때 봐서 정해요.",
+    "ja": "日曜日の予定はありません。その場の様子で決めましょう。",
+    "en": "We have no plan for Sunday. Let's play it by ear.",
+    "es": "No tenemos plan para el domingo. Ya veremos sobre la marcha.",
+    "zh": "星期天没有安排，到时候看情况吧。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "off the beaten track",
+   "rom": "",
+   "mean": {
+    "ko": "사람들이 잘 가지 않는 한적한 곳에 있어요.",
+    "ja": "人があまり行かない、知られていない所に。",
+    "en": "Away from the places most people visit.",
+    "es": "Fuera de las rutas más conocidas.",
+    "zh": "偏离热门路线，鲜为人知。"
+   },
+   "ex": "We stayed in a village off the beaten track.",
+   "exRom": "",
+   "exMean": {
+    "ko": "우리는 잘 알려지지 않은 마을에 묵었어요.",
+    "ja": "私たちは観光客があまり来ない村に泊まりました。",
+    "en": "We stayed in a village off the beaten track.",
+    "es": "Nos alojamos en un pueblo fuera de las rutas más conocidas.",
+    "zh": "我们住在一个鲜为人知的村子里。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "a blessing in disguise",
+   "rom": "",
+   "mean": {
+    "ko": "처음엔 나빠 보였지만 알고 보니 좋은 일이에요.",
+    "ja": "一見不幸に見えて、実はありがたいこと。",
+    "en": "Something that seems bad but turns out to be good.",
+    "es": "No hay mal que por bien no venga.",
+    "zh": "看似坏事，其实是好事。"
+   },
+   "ex": "Missing the bus was a blessing in disguise: we met Ana.",
+   "exRom": "",
+   "exMean": {
+    "ko": "버스를 놓친 게 오히려 잘된 일이었어요. 아나를 만났거든요.",
+    "ja": "バスに乗り遅れたのは、かえってよかったです。アナに会えましたから。",
+    "en": "Missing the bus was a blessing in disguise: we met Ana.",
+    "es": "Perder el autobús fue una suerte al final: conocimos a Ana.",
+    "zh": "没赶上公交反而是好事，我们认识了安娜。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "have butterflies in your stomach",
+   "rom": "",
+   "mean": {
+    "ko": "긴장해서 가슴이 두근거려요.",
+    "ja": "緊張してどきどきする。",
+    "en": "To feel very nervous.",
+    "es": "Tener mariposas en el estómago; estar muy nervioso.",
+    "zh": "紧张得心里七上八下。"
+   },
+   "ex": "I always have butterflies in my stomach before a speech.",
+   "exRom": "",
+   "exMean": {
+    "ko": "저는 발표 전에는 늘 가슴이 두근거려요.",
+    "ja": "スピーチの前はいつも緊張でどきどきします。",
+    "en": "I always have butterflies in my stomach before a speech.",
+    "es": "Siempre me pongo muy nervioso antes de dar un discurso.",
+    "zh": "每次演讲前我都紧张得心里七上八下。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "get cold feet",
+   "rom": "",
+   "mean": {
+    "ko": "막상 하려니 겁이 나서 망설여요.",
+    "ja": "直前になって怖じ気づく。",
+    "en": "To become too nervous to do what you planned.",
+    "es": "Echarse atrás por miedo en el último momento.",
+    "zh": "临阵退缩，事到临头害怕了。"
+   },
+   "ex": "He got cold feet and didn't jump.",
+   "exRom": "",
+   "exMean": {
+    "ko": "그는 막상 겁이 나서 뛰지 못했어요.",
+    "ja": "彼は直前で怖くなり、飛べませんでした。",
+    "en": "He got cold feet and didn't jump.",
+    "es": "Le entró miedo y no saltó.",
+    "zh": "他临阵退缩，没敢跳。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "learn the ropes",
+   "rom": "",
+   "mean": {
+    "ko": "일하는 방법을 하나씩 배워요.",
+    "ja": "仕事のやり方を覚える。",
+    "en": "To learn how a job is done.",
+    "es": "Aprender los entresijos de un trabajo.",
+    "zh": "学会做事的门道，熟悉业务。"
+   },
+   "ex": "It took me a month to learn the ropes.",
+   "exRom": "",
+   "exMean": {
+    "ko": "일을 익히는 데 한 달이 걸렸어요.",
+    "ja": "仕事を覚えるのに1か月かかりました。",
+    "en": "It took me a month to learn the ropes.",
+    "es": "Tardé un mes en aprender cómo funcionaba todo.",
+    "zh": "我花了一个月才熟悉工作。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "be on the same page",
+   "rom": "",
+   "mean": {
+    "ko": "서로 같은 생각이나 이해를 하고 있어요.",
+    "ja": "同じ認識を持っている。",
+    "en": "To agree or understand something in the same way.",
+    "es": "Estar de acuerdo; tener la misma idea.",
+    "zh": "看法一致，想法相同。"
+   },
+   "ex": "Let's talk first, so we're all on the same page.",
+   "exRom": "",
+   "exMean": {
+    "ko": "모두 같은 이해를 하도록 먼저 이야기해요.",
+    "ja": "全員の認識が合うように、まず話し合いましょう。",
+    "en": "Let's talk first, so we're all on the same page.",
+    "es": "Hablemos primero, para que todos tengamos la misma idea.",
+    "zh": "我们先谈一谈，让大家想法一致。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "take it with a grain of salt",
+   "rom": "",
+   "mean": {
+    "ko": "그대로 다 믿지 말고 걸러 들어요.",
+    "ja": "話半分に聞く。うのみにしない。",
+    "en": "To not believe something completely.",
+    "es": "Tomárselo con cautela; no creérselo del todo.",
+    "zh": "不可全信，要有所保留。"
+   },
+   "ex": "Take online reviews with a grain of salt.",
+   "exRom": "",
+   "exMean": {
+    "ko": "인터넷 후기는 걸러서 들으세요.",
+    "ja": "ネットの口コミは話半分に見ましょう。",
+    "en": "Take online reviews with a grain of salt.",
+    "es": "No te creas del todo las reseñas de internet.",
+    "zh": "网上的评论不可全信。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "en",
+   "text": "have itchy feet",
+   "rom": "",
+   "mean": {
+    "ko": "여행을 떠나고 싶어 몸이 근질근질해요.",
+    "ja": "旅に出たくてうずうずする。",
+    "en": "To want to travel or go somewhere new.",
+    "es": "Tener muchas ganas de viajar.",
+    "zh": "心痒痒，很想去旅行。"
+   },
+   "ex": "Every spring I have itchy feet.",
+   "exRom": "",
+   "exMean": {
+    "ko": "봄만 되면 떠나고 싶어 몸이 근질근질해요.",
+    "ja": "春になると、旅に出たくてうずうずします。",
+    "en": "Every spring I have itchy feet.",
+    "es": "Cada primavera me entran ganas de viajar.",
+    "zh": "每到春天我就心痒痒，想出门旅行。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "一举两得",
+   "rom": "yì jǔ liǎng dé",
+   "mean": {
+    "ko": "한 가지 일로 두 가지 이득을 봐요. 일석이조예요.",
+    "ja": "一石二鳥。一つのことで二つの得をする。",
+    "en": "To get two benefits from one action; to kill two birds with one stone.",
+    "es": "Matar dos pájaros de un tiro.",
+    "zh": "做一件事，得到两种好处。"
+   },
+   "ex": "骑车上班又省钱又锻炼身体，一举两得。",
+   "exRom": "qí chē shàngbān yòu shěng qián yòu duànliàn shēntǐ, yì jǔ liǎng dé",
+   "exMean": {
+    "ko": "자전거로 출근하면 돈도 아끼고 운동도 돼서 일석이조예요.",
+    "ja": "自転車通勤は節約にも運動にもなって一石二鳥です。",
+    "en": "Cycling to work saves money and keeps you fit: two birds with one stone.",
+    "es": "Ir en bici al trabajo ahorra dinero y es ejercicio: dos pájaros de un tiro.",
+    "zh": "骑车上班又省钱又锻炼身体，一举两得。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "半途而废",
+   "rom": "bàn tú ér fèi",
+   "mean": {
+    "ko": "끝까지 하지 않고 중간에 그만둬요.",
+    "ja": "途中で投げ出す。",
+    "en": "To give up halfway.",
+    "es": "Dejar algo a medias.",
+    "zh": "做事没做完就中途放弃。"
+   },
+   "ex": "学外语不能半途而废。",
+   "exRom": "xué wàiyǔ bù néng bàn tú ér fèi",
+   "exMean": {
+    "ko": "외국어 공부는 중간에 그만두면 안 돼요.",
+    "ja": "外国語の勉強は途中で投げ出してはいけません。",
+    "en": "You can't give up halfway when you learn a language.",
+    "es": "Al aprender un idioma no hay que dejarlo a medias.",
+    "zh": "学外语不能半途而废。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "走马观花",
+   "rom": "zǒu mǎ guān huā",
+   "mean": {
+    "ko": "말 타고 꽃구경하듯 대충 훑어봐요.",
+    "ja": "馬を走らせて花を見るように、ざっと見る。",
+    "en": "To look at flowers from a galloping horse: to take only a quick look.",
+    "es": "Ver algo muy por encima, con prisas.",
+    "zh": "骑着马看花，比喻匆忙粗略地看一看。"
+   },
+   "ex": "三天去五个城市，只能走马观花。",
+   "exRom": "sān tiān qù wǔ ge chéngshì, zhǐ néng zǒu mǎ guān huā",
+   "exMean": {
+    "ko": "사흘에 다섯 도시를 가면 대충 훑어볼 수밖에 없어요.",
+    "ja": "三日で五つの都市を回ると、ざっと見ることしかできません。",
+    "en": "Five cities in three days: you can only take a quick look.",
+    "es": "Cinco ciudades en tres días: solo se pueden ver por encima.",
+    "zh": "三天去五个城市，只能走马观花。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "恍然大悟",
+   "rom": "huǎng rán dà wù",
+   "mean": {
+    "ko": "문득 모든 것을 깨달아요.",
+    "ja": "はっと気づいて、すべてが分かる。",
+    "en": "To suddenly understand.",
+    "es": "Caer en la cuenta de repente.",
+    "zh": "一下子全明白了。"
+   },
+   "ex": "听了他的解释，我才恍然大悟。",
+   "exRom": "tīng le tā de jiěshì, wǒ cái huǎng rán dà wù",
+   "exMean": {
+    "ko": "그의 설명을 듣고서야 비로소 깨달았어요.",
+    "ja": "彼の説明を聞いて、ようやくはっと分かりました。",
+    "en": "Only after he explained did it all suddenly make sense.",
+    "es": "Solo caí en la cuenta cuando él me lo explicó.",
+    "zh": "听了他的解释，我才恍然大悟。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "开门见山",
+   "rom": "kāi mén jiàn shān",
+   "mean": {
+    "ko": "돌려 말하지 않고 바로 본론을 말해요.",
+    "ja": "前置きなしに本題に入る。",
+    "en": "To get straight to the point.",
+    "es": "Ir directo al grano.",
+    "zh": "说话直接，不绕弯子。"
+   },
+   "ex": "我就开门见山地说吧。",
+   "exRom": "wǒ jiù kāi mén jiàn shān de shuō ba",
+   "exMean": {
+    "ko": "바로 본론부터 말할게요.",
+    "ja": "単刀直入に言います。",
+    "en": "Let me get straight to the point.",
+    "es": "Iré directo al grano.",
+    "zh": "我就开门见山地说吧。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "zh",
+   "text": "乱七八糟",
+   "rom": "luàn qī bā zāo",
+   "mean": {
+    "ko": "몹시 어질러져 엉망진창이에요.",
+    "ja": "めちゃくちゃに散らかっている。",
+    "en": "In a complete mess.",
+    "es": "Estar todo patas arriba.",
+    "zh": "非常乱，没有条理。"
+   },
+   "ex": "他的房间总是乱七八糟的。",
+   "exRom": "tā de fángjiān zǒngshì luàn qī bā zāo de",
+   "exMean": {
+    "ko": "그의 방은 늘 엉망진창이에요.",
+    "ja": "彼の部屋はいつもめちゃくちゃに散らかっています。",
+    "en": "His room is always a complete mess.",
+    "es": "Su habitación siempre está patas arriba.",
+    "zh": "他的房间总是乱七八糟的。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "猫の手も借りたい",
+   "rom": "neko no te mo karitai",
+   "mean": {
+    "ko": "고양이 손이라도 빌리고 싶을 만큼 바빠요.",
+    "ja": "とても忙しくて、だれでもいいから手伝ってほしい。",
+    "en": "So busy you would take help even from a cat.",
+    "es": "Estar tan ocupado que aceptarías hasta la ayuda de un gato.",
+    "zh": "忙得连猫的手都想借，形容忙得不可开交。"
+   },
+   "ex": "年末は猫の手も借りたいほど忙しいです。",
+   "exRom": "nenmatsu wa neko no te mo karitai hodo isogashii desu",
+   "exMean": {
+    "ko": "연말에는 고양이 손이라도 빌리고 싶을 만큼 바빠요.",
+    "ja": "年末は猫の手も借りたいほど忙しいです。",
+    "en": "At the end of the year we are run off our feet.",
+    "es": "A fin de año no damos abasto.",
+    "zh": "年底忙得不可开交。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "目がない",
+   "rom": "me ga nai",
+   "mean": {
+    "ko": "아주 좋아해서 사족을 못 써요.",
+    "ja": "あるものが大好きでたまらない。",
+    "en": "To be extremely fond of something.",
+    "es": "Tener debilidad por algo.",
+    "zh": "对某样东西喜欢得不得了。"
+   },
+   "ex": "私は甘いものに目がないです。",
+   "exRom": "watashi wa amai mono ni me ga nai desu",
+   "exMean": {
+    "ko": "저는 단것이라면 사족을 못 써요.",
+    "ja": "私は甘いものに目がないです。",
+    "en": "I can't resist sweets.",
+    "es": "Los dulces son mi debilidad.",
+    "zh": "我特别爱吃甜食。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "腹を割る",
+   "rom": "hara o waru",
+   "mean": {
+    "ko": "속마음을 숨김없이 털어놓아요.",
+    "ja": "本心を隠さずに打ち明ける。",
+    "en": "To speak openly and honestly.",
+    "es": "Hablar con el corazón en la mano.",
+    "zh": "推心置腹，说出真心话。"
+   },
+   "ex": "今日は腹を割って話しましょう。",
+   "exRom": "kyō wa hara o watte hanashimashō",
+   "exMean": {
+    "ko": "오늘은 속마음을 터놓고 이야기해요.",
+    "ja": "今日は腹を割って話しましょう。",
+    "en": "Let's talk openly today.",
+    "es": "Hablemos hoy con total franqueza.",
+    "zh": "今天我们推心置腹地谈谈吧。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "顔が広い",
+   "rom": "kao ga hiroi",
+   "mean": {
+    "ko": "아는 사람이 많아요. 발이 넓어요.",
+    "ja": "知り合いが多い。",
+    "en": "To know a lot of people.",
+    "es": "Conocer a mucha gente.",
+    "zh": "认识的人很多，交游广。"
+   },
+   "ex": "彼はこの町で顔が広いです。",
+   "exRom": "kare wa kono machi de kao ga hiroi desu",
+   "exMean": {
+    "ko": "그는 이 동네에서 발이 넓어요.",
+    "ja": "彼はこの町で顔が広いです。",
+    "en": "He knows everyone in this town.",
+    "es": "En este pueblo conoce a todo el mundo.",
+    "zh": "他在这个镇上认识很多人。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "足を運ぶ",
+   "rom": "ashi o hakobu",
+   "mean": {
+    "ko": "일부러 직접 찾아가요.",
+    "ja": "わざわざ出向く。",
+    "en": "To go somewhere in person.",
+    "es": "Ir en persona a un lugar.",
+    "zh": "亲自前往，特地跑一趟。"
+   },
+   "ex": "ぜひ一度、足を運んでみてください。",
+   "exRom": "zehi ichido, ashi o hakonde mite kudasai",
+   "exMean": {
+    "ko": "꼭 한번 직접 찾아가 보세요.",
+    "ja": "ぜひ一度、足を運んでみてください。",
+    "en": "Do go and see it for yourself.",
+    "es": "No deje de ir a verlo en persona.",
+    "zh": "请一定亲自去看一看。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ja",
+   "text": "首を長くする",
+   "rom": "kubi o nagaku suru",
+   "mean": {
+    "ko": "목을 길게 빼고 기다려요. 몹시 기다려요.",
+    "ja": "今か今かと待ちこがれる。",
+    "en": "To wait eagerly.",
+    "es": "Esperar con impaciencia.",
+    "zh": "翘首以盼，焦急地等待。"
+   },
+   "ex": "返事を首を長くして待っています。",
+   "exRom": "henji o kubi o nagaku shite matte imasu",
+   "exMean": {
+    "ko": "답장을 목 빠지게 기다리고 있어요.",
+    "ja": "返事を首を長くして待っています。",
+    "en": "I'm eagerly waiting for your reply.",
+    "es": "Espero tu respuesta con impaciencia.",
+    "zh": "我在翘首等待你的回复。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "발이 넓다",
+   "rom": "bari neolda",
+   "mean": {
+    "ko": "아는 사람이 많아요.",
+    "ja": "顔が広い。知り合いが多い。",
+    "en": "To know a lot of people.",
+    "es": "Conocer a mucha gente.",
+    "zh": "人脉广，认识的人很多。"
+   },
+   "ex": "우리 이모는 발이 넓어요.",
+   "exRom": "uri imoneun bari neolbeoyo",
+   "exMean": {
+    "ko": "우리 이모는 아는 사람이 많아요.",
+    "ja": "うちのおばは顔が広いです。",
+    "en": "My aunt knows a lot of people.",
+    "es": "Mi tía conoce a mucha gente.",
+    "zh": "我姨妈认识很多人。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "손이 크다",
+   "rom": "soni keuda",
+   "mean": {
+    "ko": "씀씀이나 음식 만드는 양이 넉넉해요.",
+    "ja": "気前がよく、何でもたっぷり用意する。",
+    "en": "To be generous with amounts, such as food.",
+    "es": "Ser generoso con las cantidades.",
+    "zh": "出手大方，东西总是准备得很多。"
+   },
+   "ex": "할머니는 손이 커서 음식을 많이 하세요.",
+   "exRom": "halmeonineun soni keoseo eumsigeul mani haseyo",
+   "exMean": {
+    "ko": "할머니는 인심이 넉넉해서 음식을 많이 하세요.",
+    "ja": "おばあさんは気前がよくて、料理をたくさん作ります。",
+    "en": "Grandma is generous and always cooks a lot.",
+    "es": "La abuela es generosa y siempre cocina mucho.",
+    "zh": "奶奶很大方，做菜总是做很多。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "입이 짧다",
+   "rom": "ibi jjalda",
+   "mean": {
+    "ko": "음식을 가리거나 적게 먹어요.",
+    "ja": "食が細い。好き嫌いが多い。",
+    "en": "To be a picky or light eater.",
+    "es": "Ser de poco comer o melindroso con la comida.",
+    "zh": "挑食或吃得少。"
+   },
+   "ex": "동생은 입이 짧아서 조금만 먹어요.",
+   "exRom": "dongsaengeun ibi jjalbaseo jogeumman meogeoyo",
+   "exMean": {
+    "ko": "동생은 음식을 가려서 조금만 먹어요.",
+    "ja": "弟は食が細くて、少ししか食べません。",
+    "en": "My little brother is a light eater and only has a little.",
+    "es": "Mi hermano es de poco comer y solo toma un poco.",
+    "zh": "弟弟挑食，只吃一点点。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "눈이 높다",
+   "rom": "nuni nopda",
+   "mean": {
+    "ko": "바라는 수준이 높아서 웬만한 것에 만족하지 않아요.",
+    "ja": "理想が高い。目が肥えている。",
+    "en": "To have high standards.",
+    "es": "Ser muy exigente; tener el listón alto.",
+    "zh": "眼光高，要求高。"
+   },
+   "ex": "그는 눈이 높아서 아직 집을 못 골랐어요.",
+   "exRom": "geuneun nuni nopaseo ajik jibeul mot gollasseoyo",
+   "exMean": {
+    "ko": "그는 바라는 수준이 높아서 아직 집을 못 골랐어요.",
+    "ja": "彼は理想が高くて、まだ家を決められません。",
+    "en": "He has high standards and still hasn't chosen a house.",
+    "es": "Es muy exigente y aún no ha elegido casa.",
+    "zh": "他眼光高，到现在还没选好房子。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "바람을 쐬다",
+   "rom": "barameul ssoeda",
+   "mean": {
+    "ko": "기분을 바꾸려고 밖을 돌아다녀요.",
+    "ja": "気分転換に外へ出る。",
+    "en": "To go out for some fresh air.",
+    "es": "Salir a tomar el aire.",
+    "zh": "出去透透气，散散心。"
+   },
+   "ex": "잠깐 나가서 바람 좀 쐴까요?",
+   "exRom": "jamkkan nagaseo baram jom ssoelkkayo",
+   "exMean": {
+    "ko": "잠깐 밖에 나가서 기분을 바꿔 볼까요?",
+    "ja": "ちょっと外に出て気分転換しましょうか。",
+    "en": "Shall we go out for some fresh air?",
+    "es": "¿Salimos un rato a tomar el aire?",
+    "zh": "要不要出去透透气？"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "ko",
+   "text": "김칫국부터 마시다",
+   "rom": "gimchitgukbuteo masida",
+   "mean": {
+    "ko": "줄 사람은 생각도 없는데 미리 기대해요.",
+    "ja": "まだ決まっていないのに、先走って期待する。",
+    "en": "To count your chickens before they hatch.",
+    "es": "Vender la piel del oso antes de cazarlo.",
+    "zh": "八字还没一撇就先高兴，想得太早。"
+   },
+   "ex": "아직 모르니까 김칫국부터 마시지 마세요.",
+   "exRom": "ajik moreunikka gimchitgukbuteo masiji maseyo",
+   "exMean": {
+    "ko": "아직 모르니까 미리 기대하지 마세요.",
+    "ja": "まだ分からないので、先走って期待しないでください。",
+    "en": "We don't know yet, so don't count your chickens.",
+    "es": "Aún no se sabe, así que no vendas la piel del oso.",
+    "zh": "还不知道结果，别高兴得太早。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "tomar el pelo",
+   "rom": "",
+   "mean": {
+    "ko": "장난으로 놀려요.",
+    "ja": "からかう。",
+    "en": "To tease someone; to pull someone's leg.",
+    "es": "Burlarse de alguien en broma.",
+    "zh": "开玩笑，逗弄人。"
+   },
+   "ex": "¿Me estás tomando el pelo?",
+   "exRom": "",
+   "exMean": {
+    "ko": "지금 저 놀리는 거예요?",
+    "ja": "私をからかっているの？",
+    "en": "Are you pulling my leg?",
+    "es": "¿Te estás burlando de mí?",
+    "zh": "你在逗我吗？"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "meter la pata",
+   "rom": "",
+   "mean": {
+    "ko": "실수를 해요. 말이나 행동을 잘못해요.",
+    "ja": "へまをする。まずいことを言う。",
+    "en": "To make an embarrassing mistake; to put your foot in it.",
+    "es": "Equivocarse o decir algo inoportuno.",
+    "zh": "说错话，做错事，闯祸。"
+   },
+   "ex": "Metí la pata y dije su edad.",
+   "exRom": "",
+   "exMean": {
+    "ko": "제가 실수로 그 사람 나이를 말해 버렸어요.",
+    "ja": "うっかりその人の年を言ってしまいました。",
+    "en": "I put my foot in it and said how old he was.",
+    "es": "Me equivoqué y dije su edad.",
+    "zh": "我说漏嘴，把他的年龄说出来了。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "estar en las nubes",
+   "rom": "",
+   "mean": {
+    "ko": "딴생각을 하며 멍하니 있어요.",
+    "ja": "ぼんやりして上の空だ。",
+    "en": "To daydream; to have your head in the clouds.",
+    "es": "Estar distraído, sin prestar atención.",
+    "zh": "心不在焉，走神。"
+   },
+   "ex": "Perdona, estaba en las nubes.",
+   "exRom": "",
+   "exMean": {
+    "ko": "미안해요, 딴생각을 하고 있었어요.",
+    "ja": "ごめんなさい、ぼんやりしていました。",
+    "en": "Sorry, I was miles away.",
+    "es": "Perdona, estaba distraído.",
+    "zh": "对不起，我刚才走神了。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "costar un ojo de la cara",
+   "rom": "",
+   "mean": {
+    "ko": "값이 엄청나게 비싸요.",
+    "ja": "目が飛び出るほど高い。",
+    "en": "To cost an arm and a leg.",
+    "es": "Ser muy caro.",
+    "zh": "贵得要命。"
+   },
+   "ex": "El taxi nos costó un ojo de la cara.",
+   "exRom": "",
+   "exMean": {
+    "ko": "택시비가 엄청나게 나왔어요.",
+    "ja": "タクシー代が目が飛び出るほど高かったです。",
+    "en": "The taxi cost us an arm and a leg.",
+    "es": "El taxi nos salió carísimo.",
+    "zh": "打车花了我们一大笔钱。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "dar en el clavo",
+   "rom": "",
+   "mean": {
+    "ko": "정확히 맞혀요. 핵심을 짚어요.",
+    "ja": "ずばり言い当てる。",
+    "en": "To hit the nail on the head.",
+    "es": "Acertar exactamente.",
+    "zh": "说到点子上，一语中的。"
+   },
+   "ex": "Has dado en el clavo con tu respuesta.",
+   "exRom": "",
+   "exMean": {
+    "ko": "대답이 정확히 핵심을 짚었어요.",
+    "ja": "あなたの答えは的を射ています。",
+    "en": "Your answer hit the nail on the head.",
+    "es": "Has acertado de lleno con tu respuesta.",
+    "zh": "你的回答说到点子上了。"
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "lang": "es",
+   "text": "echar una mano",
+   "rom": "",
+   "mean": {
+    "ko": "도와줘요.",
+    "ja": "手を貸す。手伝う。",
+    "en": "To lend a hand.",
+    "es": "Ayudar a alguien.",
+    "zh": "帮把手，帮忙。"
+   },
+   "ex": "¿Me echas una mano con la maleta?",
+   "exRom": "",
+   "exMean": {
+    "ko": "가방 드는 것 좀 도와줄래요?",
+    "ja": "スーツケースを運ぶのを手伝ってくれる？",
+    "en": "Can you give me a hand with my suitcase?",
+    "es": "¿Me ayudas con la maleta?",
+    "zh": "能帮我拿一下行李箱吗？"
+   },
+   "added": "2027-01-02"
+  }
+ ],
+ "issues": [
+  {
+   "id": "2027-01",
+   "date": "2027-01-02",
+   "places": [
+    {
+     "id": "hachuri",
+     "country": "KR",
+     "lang": "ko",
+     "name": "인제 하추리산촌마을",
+     "rom": "Inje Hachuri",
+     "names": {
+      "ko": "인제 하추리산촌마을",
+      "ja": "麟蹄・ハチュリ山村",
+      "en": "Hachuri Mountain Village, Inje",
+      "es": "Aldea de montaña de Hachuri, Inje",
+      "zh": "麟蹄下楸里山村"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "설악산 자락의 산마을이에요. 전쟁 뒤 메마른 땅에 나무를 다시 심었고, 지금은 주민들이 돈을 모아 세운 마을 기업이 체험과 잡곡 가게를 꾸려요.",
+      "ja": "雪岳山のふもとの村です。戦争のあと荒れた土地に木を植え直し、今は住民が出資した村の会社が体験や雑穀の店を営んでいます。",
+      "en": "A mountain village at the foot of Mount Seorak. People replanted the bare land after the war, and today an enterprise funded by residents runs the activities and grain shop.",
+      "es": "Un pueblo de montaña al pie del Seorak. Tras la guerra replantaron la tierra yerma, y hoy una empresa pagada por los vecinos lleva las actividades y la tienda de cereales.",
+      "zh": "雪岳山脚下的山村。战后人们在荒地上重新植树，如今由村民出资成立的村企业经营体验活动和杂粮店。"
+     },
+     "do": {
+      "ko": "가마솥에 밥을 짓고, 도리깨로 곡식을 털어 봐요. 혼자 떠나는 산촌 여행과 가족 캠프도 있어요.",
+      "ja": "釜でご飯を炊き、からざおで穀物を打ってみます。一人旅のプログラムや家族キャンプもあります。",
+      "en": "Cook rice in an iron pot and thresh grain with a flail. There are also solo trips and family camps.",
+      "es": "Cocinar arroz en una olla de hierro y trillar con mayal. También hay viajes en solitario y campamentos familiares.",
+      "zh": "用铁锅煮饭，用连枷打谷。还有“一个人的山村旅行”和家庭营。"
+     },
+     "stay": {
+      "ko": "마을에 방이 65개 있어요. 숙소는 마을 공동체가 아니라 저마다 다른 업체가 운영하니, 예약할 때 어디인지 확인하세요.",
+      "ja": "村には65室あります。宿は村の共同体ではなく、それぞれ別の事業者が営んでいるので、予約のときに確かめてください。",
+      "en": "There are 65 guest rooms in the village. They are run by separate businesses, not by the village itself, so check who you are booking with.",
+      "es": "Hay 65 habitaciones en el pueblo. Las llevan negocios distintos, no la comunidad, así que compruebe con quién reserva.",
+      "zh": "村里有65间客房，由各家经营者分别经营，并非村集体经营，预订时请确认是哪一家。"
+     },
+     "phrases": [
+      {
+       "text": "가마솥밥을 지어 보고 싶어요.",
+       "rom": "gamasotbabeul jieo bogo sipeoyo",
+       "mean": {
+        "ko": "가마솥밥을 지어 보고 싶어요.",
+        "ja": "釜でご飯を炊いてみたいです。",
+        "en": "I’d like to try cooking rice in the iron pot.",
+        "es": "Me gustaría probar a cocinar arroz en la olla de hierro.",
+        "zh": "我想试试用铁锅煮饭。"
+       }
+      },
+      {
+       "text": "잘 먹었습니다.",
+       "rom": "jal meogeotseumnida",
+       "mean": {
+        "ko": "잘 먹었습니다.",
+        "ja": "ごちそうさまでした。",
+        "en": "Thank you for the meal.",
+        "es": "Gracias por la comida, estaba muy rica.",
+        "zh": "我吃好了，谢谢款待。"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/hachuri/"
+      },
+      {
+       "name": "헤럴드경제 (2026-12-12)",
+       "url": "https://www.heraldk.com/article/2026121218130310142"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "hamchang",
+     "country": "KR",
+     "lang": "ko",
+     "name": "상주 함창명주마을",
+     "rom": "Sangju Hamchang",
+     "names": {
+      "ko": "상주 함창명주마을",
+      "ja": "尚州・咸昌明紬の村",
+      "en": "Hamchang Silk Village, Sangju",
+      "es": "Pueblo de la seda de Hamchang, Sangju",
+      "zh": "尚州咸昌明绸村"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "경상북도 상주의 비단 마을이에요. 뽕나무를 기르고 누에를 치고 명주를 짜는 일이 지금도 이어지고, 공방에서 그 솜씨를 직접 보여 줘요.",
+      "ja": "慶尚北道・尚州の絹の村です。桑を育て、蚕を飼い、明紬を織る仕事が今も続き、工房でその技を見せてくれます。",
+      "en": "A silk village in Sangju, North Gyeongsang. People still grow mulberry, raise silkworms and weave silk, and workshops show visitors how it is done.",
+      "es": "Un pueblo de la seda en Sangju, Gyeongsang del Norte. Aún se cultivan moreras, se crían gusanos y se teje, y los talleres lo enseñan al visitante.",
+      "zh": "庆尚北道尚州的丝绸村。种桑、养蚕、织绸一直延续至今，作坊会向游客展示这些手艺。"
+     },
+     "do": {
+      "ko": "명주 길쌈과 천연 염색, 한복 입기를 체험하고 함창명주박물관을 둘러봐요. 가기 전에 체험하는 날짜를 물어보세요.",
+      "ja": "明紬の機織り、天然染め、韓服の着付けを体験し、咸昌明紬博物館を見て回ります。行く前に体験できる日を聞いてください。",
+      "en": "Try silk weaving, natural dyeing and wearing a hanbok, and visit the Hamchang Silk Museum. Ask about activity days before you go.",
+      "es": "Probar el tejido de seda, el tinte natural y el hanbok, y visitar el Museo de la Seda de Hamchang. Pregunte antes qué días hay actividades.",
+      "zh": "体验织绸、天然染色和穿韩服，参观咸昌明绸博物馆。出发前请先问清体验日期。"
+     },
+     "stay": {
+      "ko": "마을 안 숙소는 공식 자료에서 확인하지 못했어요. 가기 전에 상주시 관광 안내에 물어보세요.",
+      "ja": "村の中の宿は公式資料で確認できませんでした。出発前に尚州市の観光案内に聞いてください。",
+      "en": "We could not confirm lodging inside the village from official material. Ask Sangju’s tourist office before you go.",
+      "es": "No pudimos confirmar alojamiento dentro del pueblo en fuentes oficiales. Pregunte antes a la oficina de turismo de Sangju.",
+      "zh": "官方资料中没有查到村内住宿，出发前请向尚州市旅游咨询处确认。"
+     },
+     "phrases": [
+      {
+       "text": "명주는 어떻게 짜요?",
+       "rom": "myeongjuneun eotteoke jjayo",
+       "mean": {
+        "ko": "명주는 어떻게 짜요?",
+        "ja": "明紬はどうやって織るんですか。",
+        "en": "How do you weave the silk?",
+        "es": "¿Cómo se teje la seda?",
+        "zh": "明绸是怎么织的？"
+       }
+      },
+      {
+       "text": "만져 봐도 돼요?",
+       "rom": "manjyeo bwado dwaeyo",
+       "mean": {
+        "ko": "만져 봐도 돼요?",
+        "ja": "触ってみてもいいですか。",
+        "en": "May I touch it?",
+        "es": "¿Puedo tocarlo?",
+        "zh": "可以摸一摸吗？"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/hamchang-silk-village/"
+      },
+      {
+       "name": "경북매일 (2026-12-13)",
+       "url": "https://kbmaeil.com/article/20261213500088"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "ojika",
+     "country": "JP",
+     "lang": "ja",
+     "name": "小値賀町",
+     "rom": "Ojika-chō",
+     "names": {
+      "ko": "오지카 섬",
+      "ja": "小値賀町",
+      "en": "Ojika Island",
+      "es": "Isla de Ojika",
+      "zh": "小值贺町"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "나가사키현 고토 열도 북쪽 끝, 섬 17개로 이루어진 마을이에요. 농사와 고기잡이로 살아가는 섬사람들이 손님을 따뜻하게 맞아 줘요.",
+      "ja": "長崎県・五島列島の北の端、17の島からなる町です。農業と漁業で暮らす島の人たちが、旅人を温かく迎えてくれます。",
+      "en": "A town of 17 islands at the northern tip of the Goto Islands, Nagasaki. Islanders who live by farming and fishing give visitors a warm welcome.",
+      "es": "Un municipio de 17 islas en el extremo norte de las Goto, Nagasaki. Los isleños viven del campo y de la pesca y reciben con cariño al viajero.",
+      "zh": "位于长崎县五岛列岛最北端，由17座岛屿组成。以务农和捕鱼为生的岛民热情迎接客人。"
+     },
+     "do": {
+      "ko": "섬 어머니와 제철 채소와 생선으로 집밥을 만들거나, 저녁에 섬 집을 찾아가 함께 요리하고 밥을 먹어요.",
+      "ja": "島のお母さんと旬の野菜や魚で家庭料理を作ったり、夕方に島の家を訪ねて一緒に料理し、食卓を囲んだりします。",
+      "en": "Cook with an island mother using seasonal vegetables and fish, or visit a home in the evening to cook and eat together.",
+      "es": "Cocinar con una madre de la isla verduras y pescado de temporada, o ir por la tarde a una casa a cocinar y cenar juntos.",
+      "zh": "和岛上的妈妈一起用时令蔬菜和鲜鱼做家常菜，或者傍晚到岛民家里一起做饭、吃饭。"
+     },
+     "stay": {
+      "ko": "백 년 넘은 집을 고친 숙소 여섯 채와 섬 가족 집에 묵는 민박이 있어요. 섬의 관광 협회에 문의하세요.",
+      "ja": "築100年を超える家を直した宿が6棟と、島の家庭に泊まる民泊があります。島の観光協会に問い合わせてください。",
+      "en": "There are six restored houses more than a century old, and homestays with island families. Contact the island’s tourism association.",
+      "es": "Hay seis casas restauradas de más de cien años y alojamiento con familias. Consulte a la asociación de turismo de la isla.",
+      "zh": "有六座由百年老屋改造的住宿，也可以住在岛民家里。请联系岛上的旅游协会。"
+     },
+     "phrases": [
+      {
+       "text": "お世話になります。",
+       "rom": "osewa ni narimasu",
+       "mean": {
+        "ko": "잘 부탁드려요. 신세 지겠습니다.",
+        "ja": "お世話になります。",
+        "en": "Thank you for having me.",
+        "es": "Gracias por recibirme.",
+        "zh": "请多关照，给您添麻烦了。"
+       }
+      },
+      {
+       "text": "一緒に作ってもいいですか。",
+       "rom": "issho ni tsukutte mo ii desu ka",
+       "mean": {
+        "ko": "같이 만들어도 돼요?",
+        "ja": "一緒に作ってもいいですか。",
+        "en": "May I cook with you?",
+        "es": "¿Puedo cocinar con usted?",
+        "zh": "我可以跟您一起做吗？"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/ojika/"
+      },
+      {
+       "name": "おぢか島旅",
+       "url": "https://www.chillnn.com/176d1384e791b7"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "yamakoshi",
+     "country": "JP",
+     "lang": "ja",
+     "name": "山古志",
+     "rom": "Yamakoshi",
+     "names": {
+      "ko": "야마코시",
+      "ja": "山古志",
+      "en": "Yamakoshi",
+      "es": "Yamakoshi",
+      "zh": "山古志"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "니가타현 나가오카시의 산마을로, 비단잉어가 처음 태어난 곳이에요. 계단식 논과 잉어 연못이 이어지고, 2004년 큰 지진을 이겨 냈어요.",
+      "ja": "新潟県長岡市の山の村で、錦鯉が生まれた所です。棚田と鯉の池が続き、2004年の大きな地震を乗り越えました。",
+      "en": "A mountain district of Nagaoka, Niigata, and the birthplace of ornamental koi. Rice terraces and koi ponds cover its slopes, and it recovered from a major earthquake in 2004.",
+      "es": "Un distrito de montaña de Nagaoka, Niigata, cuna de las carpas koi. Hay arrozales y estanques en terrazas, y se recuperó de un gran terremoto en 2004.",
+      "zh": "新潟县长冈市的山村，是锦鲤的发源地。梯田和锦鲤池连绵不断，村民走出了2004年大地震的伤痛。"
+     },
+     "do": {
+      "ko": "교류관 오라타루에서 비단잉어와 지진 전시를 보고, 자전거를 빌리거나 안내를 신청해 계단식 논을 둘러봐요. 안내는 미리 연락해 두는 게 좋아요.",
+      "ja": "交流館「おらたる」で錦鯉と地震の展示を見て、自転車を借りたりガイドを頼んだりして棚田を巡ります。ガイドは前もって連絡しておくと安心です。",
+      "en": "See the koi and the earthquake exhibition at the Orataru centre, then rent a bicycle or book a guide to explore the terraces. Contact them in advance for a guide.",
+      "es": "Ver las carpas y la exposición sobre el terremoto en el centro Orataru, y recorrer las terrazas en bici o con guía. Para el guía, avise con antelación.",
+      "zh": "在交流馆“Orataru”看锦鲤和地震展览，再租自行车或请向导游览梯田。请向导最好提前联系。"
+     },
+     "stay": {
+      "ko": "농촌 숙소가 있어요. 교류관 오라타루의 안내 창구에 먼저 물어보세요.",
+      "ja": "農村の宿があります。まず交流館「おらたる」の案内窓口に聞いてください。",
+      "en": "There is rural lodging in the area. Ask first at the Orataru visitor desk.",
+      "es": "Hay alojamiento rural. Pregunte primero en el mostrador del centro Orataru.",
+      "zh": "当地有乡村住宿，请先向交流馆“Orataru”的咨询窗口打听。"
+     },
+     "phrases": [
+      {
+       "text": "この鯉は何歳ですか。",
+       "rom": "kono koi wa nansai desu ka",
+       "mean": {
+        "ko": "이 잉어는 몇 살이에요?",
+        "ja": "この鯉は何歳ですか。",
+        "en": "How old is this koi?",
+        "es": "¿Cuántos años tiene esta carpa?",
+        "zh": "这条锦鲤几岁了？"
+       }
+      },
+      {
+       "text": "棚田はどちらですか。",
+       "rom": "tanada wa dochira desu ka",
+       "mean": {
+        "ko": "계단식 논은 어느 쪽이에요?",
+        "ja": "棚田はどちらですか。",
+        "en": "Which way are the rice terraces?",
+        "es": "¿Por dónde se va a las terrazas de arroz?",
+        "zh": "梯田在哪边？"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/yamakoshi/"
+      },
+      {
+       "name": "観光庁 (おらたる)",
+       "url": "https://www.mlit.go.jp/tagengo-db/common/001925530.docx"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "jingshan",
+     "country": "CN",
+     "lang": "zh",
+     "name": "径山村",
+     "rom": "Jìngshān Cūn",
+     "names": {
+      "ko": "징산 마을",
+      "ja": "径山村",
+      "en": "Jingshan Village",
+      "es": "Aldea de Jingshan",
+      "zh": "径山村"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "항저우 서쪽의 차 마을이에요. 천 년 넘게 차를 길러 왔고, 이곳의 징산차연은 2022년 유네스코 인류무형문화유산에 오른 중국 전통 차 문화에 들어 있어요.",
+      "ja": "杭州の西にあるお茶の村です。千年以上お茶を育て、「径山茶宴」は2022年にユネスコ無形文化遺産になった中国伝統の茶文化に含まれています。",
+      "en": "A tea village west of Hangzhou that has grown tea for over a thousand years. Its tea banquet is part of the Chinese tea tradition UNESCO listed as intangible heritage in 2022.",
+      "es": "Un pueblo del té al oeste de Hangzhou, con más de mil años de cultivo. Su banquete del té forma parte de la tradición china inscrita por la UNESCO en 2022.",
+      "zh": "杭州西边的茶村，种茶已有一千多年。“径山茶宴”是2022年列入联合国教科文组织人类非遗名录的中国传统制茶技艺及其相关习俗的一部分。"
+     },
+     "do": {
+      "ko": "송나라 때부터 내려온 차 거품 내기와 차솔 만들기를 만나고, 차밭과 대숲 사이를 걸어요.",
+      "ja": "宋の時代から伝わる点茶や茶筅づくりに触れ、茶畑と竹林の間を歩きます。",
+      "en": "Discover Song-dynasty tea whisking and the craft of making tea whisks, and walk among tea fields and bamboo.",
+      "es": "Descubrir cómo se batía el té en la dinastía Song y cómo se hacen los batidores, y pasear entre té y bambú.",
+      "zh": "了解从宋代传下来的点茶和茶筅制作，在茶园和竹林间散步。"
+     },
+     "stay": {
+      "ko": "마을의 온라인 안내에서 민박을 예약할 수 있어요. 2025년에 50만 명 가까이 찾은 곳이라 주말은 붐빌 수 있어요.",
+      "ja": "村のオンライン案内で民宿を予約できます。2025年に50万人近くが訪れたので、週末は混むことがあります。",
+      "en": "You can book homestays through the village’s online guide. Nearly 500,000 people came in 2025, so weekends can be busy.",
+      "es": "Se puede reservar alojamiento en la guía en línea del pueblo. En 2025 vinieron casi 500 000 personas; los fines de semana puede haber gente.",
+      "zh": "可以通过村里的线上导览预订民宿。2025年有近50万人到访，周末可能比较热闹。"
+     },
+     "phrases": [
+      {
+       "text": "可以教我点茶吗？",
+       "rom": "kěyǐ jiāo wǒ diǎn chá ma",
+       "mean": {
+        "ko": "차 거품 내는 법을 가르쳐 주실 수 있어요?",
+        "ja": "お茶の点て方を教えてもらえますか。",
+        "en": "Could you teach me how to whisk the tea?",
+        "es": "¿Me enseña a batir el té?",
+        "zh": "可以教我点茶吗？"
+       }
+      },
+      {
+       "text": "这是今年的新茶吗？",
+       "rom": "zhè shì jīnnián de xīnchá ma",
+       "mean": {
+        "ko": "이건 올해 나온 햇차예요?",
+        "ja": "これは今年の新茶ですか。",
+        "en": "Is this this year’s new tea?",
+        "es": "¿Es té nuevo de este año?",
+        "zh": "这是今年的新茶吗？"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/jingshan/"
+      },
+      {
+       "name": "杭州网 (2026-12-12)",
+       "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/12/content_9423143.htm"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "banos-de-montemayor",
+     "country": "ES",
+     "lang": "es",
+     "name": "Baños de Montemayor",
+     "rom": "",
+     "names": {
+      "ko": "바뇨스 데 몬테마요르",
+      "ja": "バニョス・デ・モンテマジョール",
+      "en": "Baños de Montemayor",
+      "es": "Baños de Montemayor",
+      "zh": "巴尼奥斯-德蒙特马约尔"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2026"
+     },
+     "why": {
+      "ko": "카세레스 북쪽 산골의 온천 마을이에요. 로마 시대부터 온천을 썼고, 옛길 은의 길 위에 있어요.",
+      "ja": "カセレス県北部の山あいの温泉の村です。ローマ時代から温泉が使われ、古い街道「銀の道」の上にあります。",
+      "en": "A spa village in the hills of northern Cáceres, on the old Silver Route. Its hot springs have been used since Roman times.",
+      "es": "Un pueblo termal entre montañas, en el norte de Cáceres y en plena Vía de la Plata. Sus aguas se usan desde época romana.",
+      "zh": "卡塞雷斯省北部山间的温泉小镇，坐落在古道“银之路”上，温泉从罗马时代用到今天。"
+     },
+     "do": {
+      "ko": "밤나무 바구니 짜기 전통이 남은 카스타냐르 동네를 걷고, 은의 길 안내관을 본 뒤 온천에 몸을 담가요.",
+      "ja": "栗の木のかごづくりが伝わるカスタニャール地区を歩き、「銀の道」の案内館を見てから温泉につかります。",
+      "en": "Walk through the Castañar quarter, home of chestnut basket-making, visit the Silver Route centre and then soak in the hot springs.",
+      "es": "Pasear por el barrio del Castañar, cuna de la cestería de castaño, visitar el centro de la Vía de la Plata y darse un baño termal.",
+      "zh": "走走保留着栗木编篮传统的卡斯塔尼亚尔街区，参观“银之路”展示中心，再泡个温泉。"
+     },
+     "stay": {
+      "ko": "숙소는 마을 관광 안내소나 암브로스 골짜기 관광 누리집에서 찾아보세요.",
+      "ja": "宿は村の観光案内所か、アンブロス谷の観光サイトで探してください。",
+      "en": "Look for lodging at the village tourist office or on the Ambroz Valley tourism website.",
+      "es": "Busque alojamiento en la oficina de turismo o en la web del Valle del Ambroz.",
+      "zh": "住宿可以向镇上的旅游咨询处打听，或在安布罗斯山谷旅游网站上查找。"
+     },
+     "phrases": [
+      {
+       "text": "¿Me enseña cómo se hace?",
+       "rom": "",
+       "mean": {
+        "ko": "어떻게 만드는지 보여 주시겠어요?",
+        "ja": "作り方を見せてもらえますか。",
+        "en": "Could you show me how it’s made?",
+        "es": "¿Me enseña cómo se hace?",
+        "zh": "能教我怎么做吗？"
+       }
+      },
+      {
+       "text": "¡Qué bonita es esta cesta!",
+       "rom": "",
+       "mean": {
+        "ko": "이 바구니 정말 예뻐요!",
+        "ja": "このかご、とてもきれいですね。",
+        "en": "What a beautiful basket!",
+        "es": "¡Qué bonita es esta cesta!",
+        "zh": "这个篮子真漂亮！"
+       }
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/banos-de-montemayor/"
+      },
+      {
+       "name": "Turismo Ambroz-Cáparra",
+       "url": "https://turismoambrozcaparra.es/banos-de-montemayor/"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "bo-suak",
+     "country": "TH",
+     "lang": "th",
+     "name": "บ้านบ่อสวก",
+     "rom": "Ban Bo Suak",
+     "names": {
+      "ko": "보쑤악 마을",
+      "ja": "ボースアック村",
+      "en": "Bo Suak",
+      "es": "Bo Suak",
+      "zh": "波苏阿村"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2024"
+     },
+     "why": {
+      "ko": "태국 북부 난 시내에서 15분쯤 떨어진 조용한 마을이에요. 750년 된 가마터가 발견되면서 도자기 전통이 되살아났어요.",
+      "ja": "タイ北部、ナーンの町から15分ほどの静かな村です。750年前の窯跡が見つかり、焼き物の伝統がよみがえりました。",
+      "en": "A quiet village about 15 minutes from Nan in northern Thailand. The discovery of a 750-year-old kiln brought its pottery tradition back to life.",
+      "es": "Un pueblo tranquilo a unos 15 minutos de Nan, en el norte de Tailandia. El hallazgo de un horno de 750 años revivió su tradición alfarera.",
+      "zh": "位于泰国北部，距难府市区约15分钟，十分宁静。750年前古窑的发现让这里的制陶传统重新焕发生机。"
+     },
+     "do": {
+      "ko": "옛 가마터와 도자기 박물관을 보고, 마을 요리사에게 북부식 허브 소시지 만들기를 배우고, 난 지방 무늬를 짜는 이웃 마을을 찾아가요.",
+      "ja": "古い窯跡と焼き物の博物館を見て、村の料理人に北部のハーブソーセージ作りを習い、ナーン地方の模様を織る隣の村を訪ねます。",
+      "en": "See the old kiln and the pottery museum, learn to make northern herb sausage from a village cook, and visit the nearby weavers.",
+      "es": "Ver el horno antiguo y el museo de cerámica, aprender a hacer la salchicha de hierbas del norte con una cocinera local y visitar a las tejedoras vecinas.",
+      "zh": "参观古窑和陶器博物馆，跟村里的厨师学做泰北香草香肠，再去附近看织布。"
+     },
+     "stay": {
+      "ko": "마을 홈스테이가 있어요. 영어가 잘 통하지 않을 수 있고 대중교통이 없으니, 오가는 방법까지 미리 정해 두세요.",
+      "ja": "村のホームステイがあります。英語が通じにくいことがあり、公共交通もないので、行き帰りの方法まで前もって決めておきましょう。",
+      "en": "The village has homestays. Little English is spoken and there is no public transport, so arrange your way there and back in advance.",
+      "es": "Hay alojamiento en casas del pueblo. Se habla poco inglés y no hay transporte público; organice antes la ida y la vuelta.",
+      "zh": "村里有家庭寄宿。当地会英语的人不多，也没有公共交通，请提前安排好往返方式。"
+     },
+     "phrases": [
+      {
+       "text": "สวัสดี",
+       "rom": "sawatdi",
+       "mean": {
+        "ko": "안녕하세요",
+        "ja": "こんにちは",
+        "en": "Hello",
+        "es": "Hola",
+        "zh": "你好"
+       },
+       "clip": "w8"
+      },
+      {
+       "text": "ขอบคุณ",
+       "rom": "khopkhun",
+       "mean": {
+        "ko": "고마워요",
+        "ja": "ありがとう",
+        "en": "Thank you",
+        "es": "Gracias",
+        "zh": "谢谢"
+       },
+       "clip": "w9"
+      },
+      {
+       "text": "อร่อย",
+       "rom": "aroi",
+       "mean": {
+        "ko": "맛있어요",
+        "ja": "おいしい",
+        "en": "It’s delicious",
+        "es": "Está rico",
+        "zh": "真好吃"
+       },
+       "clip": "w15"
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/bo-suak-thailand/"
+      },
+      {
+       "name": "Thailand.go.th",
+       "url": "https://thailand.go.th/issue-focus-detail/001_02_179"
+      },
+      {
+       "name": "DASTA",
+       "url": "https://smartdastaapp.dasta.or.th/place/543?lang=en"
+      },
+      {
+       "name": "Thailandee",
+       "url": "https://www.thailandee.com/en/visit-thailand/ban-bo-suak-community-nan-415"
+      }
+     ],
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "quynh-son",
+     "country": "VN",
+     "lang": "vi",
+     "name": "Làng Quỳnh Sơn",
+     "rom": "",
+     "names": {
+      "ko": "꾸인선 마을",
+      "ja": "クインソン村",
+      "en": "Quynh Son Village",
+      "es": "Aldea de Quynh Son",
+      "zh": "琼山村"
+     },
+     "award": {
+      "by": "UN Tourism",
+      "year": "2025"
+     },
+     "why": {
+      "ko": "랑선성 박선 골짜기에 있는 따이족 마을이에요. 나무 기둥 위에 지은 전통 집이 400채 넘게 남아 있어요.",
+      "ja": "ランソン省バクソン谷にあるタイー族の村です。木の柱の上に建てた伝統の家が400軒以上残っています。",
+      "en": "A Tày village in the Bac Son valley, Lang Son. More than 400 traditional stilt houses still stand here.",
+      "es": "Un pueblo de la etnia tày en el valle de Bac Son, Lang Son. Conserva más de 400 casas tradicionales sobre pilotes.",
+      "zh": "位于谅山省北山谷地的岱族村庄，保留着四百多座传统高脚屋。"
+     },
+     "do": {
+      "ko": "따이족 가족과 밥을 짓고 농사일을 거들고, 음양 기와를 굽는 이웃 마을을 찾아가요.",
+      "ja": "タイー族の家族と料理や畑仕事をし、陰陽瓦を焼く近くの村を訪ねます。",
+      "en": "Cook and farm with a Tày family, and visit the nearby village that fires yin-yang roof tiles.",
+      "es": "Cocinar y trabajar el campo con una familia tày, y visitar el pueblo cercano donde se cuecen las tejas «yin-yang».",
+      "zh": "和岱族人家一起做饭、干农活，去附近的村子看阴阳瓦的烧制。"
+     },
+     "stay": {
+      "ko": "따이족 가족이 꾸리는 전통 집 홈스테이가 아홉 곳 있어요(2025년 보도). 여럿이 함께 쓰는 방도 있으니 미리 물어보세요.",
+      "ja": "タイー族の家族が営む伝統家屋のホームステイが9軒あります（2025年の報道）。相部屋もあるので、先に確認してください。",
+      "en": "Nine homestays are run by Tày families in traditional houses (2025 report). Some rooms are shared, so ask first.",
+      "es": "Hay nueve alojamientos de familias tày en casas tradicionales (según la prensa en 2025). Algunas habitaciones son compartidas; pregunte antes.",
+      "zh": "有九家由岱族家庭经营的传统民居寄宿（2025年报道）。有的房间是多人共用的，请提前问清楚。"
+     },
+     "phrases": [
+      {
+       "text": "Xin chào",
+       "rom": "",
+       "mean": {
+        "ko": "안녕하세요",
+        "ja": "こんにちは",
+        "en": "Hello",
+        "es": "Hola",
+        "zh": "你好"
+       },
+       "clip": "w8"
+      },
+      {
+       "text": "Cảm ơn",
+       "rom": "",
+       "mean": {
+        "ko": "고마워요",
+        "ja": "ありがとう",
+        "en": "Thank you",
+        "es": "Gracias",
+        "zh": "谢谢"
+       },
+       "clip": "w9"
+      },
+      {
+       "text": "Ngon quá",
+       "rom": "",
+       "mean": {
+        "ko": "정말 맛있어요",
+        "ja": "とてもおいしい",
+        "en": "So delicious",
+        "es": "¡Qué rico!",
+        "zh": "真好吃"
+       },
+       "clip": "w15"
+      }
+     ],
+     "sources": [
+      {
+       "name": "UN Tourism",
+       "url": "https://tourism-villages.unwto.org/en/villages/quynh-son-community-based-tourism-village/"
+      },
+      {
+       "name": "VietNamNet",
+       "url": "https://vietnamnet.vn/en/what-to-expect-in-quynh-son-vietnam-s-award-winning-tourism-village-2461240.html"
+      }
+     ],
+     "checked": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}

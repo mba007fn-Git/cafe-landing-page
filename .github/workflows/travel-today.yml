@@ -1,0 +1,37 @@
+# Renews travel-lab/today.json (reference rates and weather) four times a day.
+# Readers' devices only ever read that file from this site.
+name: Travel Lab today file
+on:
+  schedule:
+    - cron: '17 2,8,14,20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: travel-today
+jobs:
+  today:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Get the site
+        run: |
+          gh auth setup-git
+          gh repo clone "$GITHUB_REPOSITORY" . -- --depth 1 --branch main
+      - name: Read the sources
+        run: node travel-lab/today.js
+      - name: Check the file
+        run: node travel-lab/check-today.js
+      - name: Publish it
+        run: |
+          git diff --quiet -- travel-lab/today.json && { echo 'nothing new'; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Travel Lab: renew today.json' -- travel-lab/today.json
+          for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          # a push made with this token does not start a Pages build by itself
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
